@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon sementara: pil vertikal (game bar) dengan titik aksen -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 a12,12 0 0 1 12,12 v28 a12,12 0 0 1 -24,0 v-28 a12,12 0 0 1 12,-12 z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M48,42 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0 z" />
+</vector>

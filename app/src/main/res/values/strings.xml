@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xinistar Game Bar</string>
+
+    <!-- Permission Hub -->
+    <string name="perm_title">Izin Sistem</string>
+    <string name="perm_intro">Xinistar membutuhkan beberapa izin khusus agar profil gim dapat berjalan otomatis.</string>
+    <string name="perm_status_on">Aktif</string>
+    <string name="perm_status_off">Belum diaktifkan</string>
+    <string name="perm_enable">Aktifkan</string>
+    <string name="perm_optional">Opsional</string>
+    <string name="perm_continue">Lanjut ke Dashboard</string>
+    <string name="perm_disclosure_title">Sebelum melanjutkan</string>
+    <string name="perm_disclosure_confirm">Lanjutkan</string>
+    <string name="perm_cancel">Batal</string>
+    <string name="perm_disclosure_footer">Data diproses sepenuhnya di perangkat dan tidak dikirim ke server mana pun.</string>
+
+    <string name="perm_usage_title">Akses Penggunaan (Usage Access)</string>
+    <string name="perm_usage_desc">Untuk mengetahui aplikasi yang sedang terbuka di layar, sehingga profil gim diterapkan saat gim dibuka dan dipulihkan saat ditutup.</string>
+    <string name="perm_overlay_title">Tampil di Atas Aplikasi Lain</string>
+    <string name="perm_overlay_desc">Untuk menampilkan Game Bar mengambang dan panel kontrol cepat di atas gim.</string>
+    <string name="perm_dnd_title">Akses Jangan Ganggu (DND)</string>
+    <string name="perm_dnd_desc">Untuk mengaktifkan mode Jangan Ganggu selama bermain dan mengembalikannya ke pengaturan semula setelah keluar dari gim.</string>
+    <string name="perm_notif_title">Tampilkan Notifikasi</string>
+    <string name="perm_notif_desc">Android mewajibkan notifikasi untuk menandai bahwa layanan Xinistar sedang berjalan.</string>
+    <string name="perm_write_title">Ubah Pengaturan Sistem</string>
+    <string name="perm_write_desc">Untuk mengatur kecerahan layar sesuai profil gim. Tanpa izin ini, kecerahan tidak diubah.</string>
+    <string name="perm_listener_title">Akses Notifikasi</string>
+    <string name="perm_listener_desc">Untuk menghitung jumlah notifikasi yang ditahan selama sesi. Isi notifikasi tidak dibaca maupun disimpan.</string>
+    <string name="perm_battery_title">Baterai Tidak Dibatasi</string>
+    <string name="perm_battery_desc">Membantu mencegah sistem (terutama Xiaomi, Oppo, Vivo) menghentikan layanan Xinistar saat gim berjalan. Pilih \"Tidak dibatasi\" atau \"Unrestricted\".</string>
+
+    <!-- Dashboard -->
+    <string name="dash_empty">Belum ada gim. Ketuk \"Tambah Gim\" untuk memulai.</string>
+    <string name="dash_add">Tambah Gim</string>
+    <string name="dash_perm_banner">Izin belum lengkap. Layanan belum bisa berjalan.</string>
+    <string name="dash_perm_action">Atur Izin</string>
+    <string name="picker_title">Pilih aplikasi</string>
+    <string name="picker_game_badge">Gim</string>
+    <string name="picker_empty">Tidak ada aplikasi lain yang bisa ditambahkan.</string>
+
+    <string name="dash_service_title">Layanan Xinistar</string>
+    <string name="dash_service_desc">Memantau gim yang dibuka dan menerapkan profilnya secara otomatis.</string>
+    <string name="notif_channel_name">Status layanan</string>
+    <string name="notif_title">Xinistar aktif</string>
+    <string name="notif_text">Memantau gim yang terdaftar</string>
+
+    <!-- Riwayat -->
+    <string name="history_title">Riwayat</string>
+    <string name="history_empty">Belum ada sesi. Riwayat muncul setelah Anda selesai bermain gim terdaftar.</string>
+    <string name="history_clear">Hapus riwayat</string>
+    <string name="history_clear_confirm">Semua riwayat sesi dihapus dari perangkat ini. Profil gim tidak terpengaruh.</string>
+    <string name="history_time_hm">%1$d j %2$d m</string>
+    <string name="history_time_m">%1$d m</string>
+    <string name="history_sessions_notifs">%1$d sesi · %2$d notifikasi masuk</string>
+    <string name="history_temp">Suhu baterai rata-rata %1$.1f°C · maks %2$.1f°C</string>
+
+    <!-- Panduan baterai per pabrikan (nama menu bisa berbeda tiap versi sistem) -->
+    <string name="hint_xiaomi">Xiaomi/Redmi/POCO: Info Aplikasi Xinistar, Hemat baterai, pilih \"Tanpa batasan\", lalu aktifkan \"Mulai otomatis\".</string>
+    <string name="hint_oppo">Oppo/Realme/OnePlus: Info Aplikasi Xinistar, Penggunaan baterai, izinkan aktivitas latar belakang, lalu aktifkan \"Mulai otomatis\".</string>
+    <string name="hint_vivo">Vivo/iQOO: Info Aplikasi Xinistar, Baterai, pilih \"Tidak dibatasi\", lalu izinkan aktivitas latar belakang.</string>
+    <string name="hint_samsung">Samsung: Info Aplikasi Xinistar, Baterai, pilih \"Tidak dibatasi\", dan pastikan Xinistar tidak masuk daftar \"Aplikasi tidur\".</string>
+
+    <!-- Overlay -->
+    <string name="trigger_desc">Xinistar Game Bar</string>
+    <string name="panel_close">Tutup</string>
+    <string name="panel_battery">Baterai %1$d%%</string>
+    <string name="panel_charging">mengisi</string>
+    <string name="panel_temp">Suhu baterai %1$.1f°C</string>
+    <string name="panel_duration">Durasi bermain %1$s</string>
+    <string name="panel_notifs">Notifikasi masuk: %1$d</string>
+    <string name="panel_brightness">Kecerahan</string>
+    <string name="panel_volume">Volume media</string>
+    <string name="panel_dnd">Jangan Ganggu</string>
+    <string name="panel_need_permission">izin belum aktif</string>
+    <string name="panel_touch_guard">Touch Guard (redupkan layar)</string>
+    <string name="guard_hint">Tahan layar untuk membuka kunci</string>
+
+    <!-- Profil gim -->
+    <string name="profile_back">Kembali</string>
+    <string name="profile_not_found">Profil tidak ditemukan.</string>
+    <string name="profile_enabled">Otomatisasi aktif</string>
+    <string name="profile_dnd">Mode Jangan Ganggu</string>
+    <string name="dnd_off">Mati</string>
+    <string name="dnd_priority">Prioritas</string>
+    <string name="dnd_silence">Hening</string>
+    <string name="profile_brightness">Atur kecerahan</string>
+    <string name="profile_brightness_value">Kecerahan %1$d%%</string>
+    <string name="profile_volume">Atur volume media</string>
+    <string name="profile_volume_value">Volume media %1$d%%</string>
+    <string name="profile_gamebar">Tampilkan Game Bar</string>
+    <string name="profile_save">Simpan</string>
+    <string name="profile_delete">Hapus dari daftar</string>
+</resources>
